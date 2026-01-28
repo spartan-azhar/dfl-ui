@@ -1,0 +1,10 @@
+import { Meta, StoryObj } from '@storybook/react-vite';
+import { Spinner } from './Spinner';
+declare const meta: Meta<typeof Spinner>;
+export default meta;
+type Story = StoryObj<typeof Spinner>;
+export declare const Wave: Story;
+export declare const Slide: Story;
+export declare const Spiral: Story;
+export declare const Pulse: Story;
+export declare const Random: Story;
