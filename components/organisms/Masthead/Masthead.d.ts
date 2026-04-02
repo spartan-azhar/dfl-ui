@@ -11,4 +11,4 @@ export interface MastheadProps {
     /** The content to render in the main section of the masthead. */
     children?: React.ReactNode;
 }
-export declare const Masthead: ({ brand, toolbarItems, children }: MastheadProps) => import("react/jsx-runtime").JSX.Element;
+export declare const Masthead: React.ForwardRefExoticComponent<MastheadProps & React.RefAttributes<HTMLElement>>;

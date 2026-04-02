@@ -1,7 +1,7 @@
 import { StoryObj } from '@storybook/react-vite';
 declare const meta: {
     title: string;
-    component: ({ brand, toolbarItems, children }: import('./Masthead').MastheadProps) => import("react/jsx-runtime").JSX.Element;
+    component: import('../../../../node_modules/react').ForwardRefExoticComponent<import('./Masthead').MastheadProps & import('../../../../node_modules/react').RefAttributes<HTMLElement>>;
     parameters: {
         layout: string;
     };
